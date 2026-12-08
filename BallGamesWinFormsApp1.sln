@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BallGamesWinFormsApp1", "BallGamesWinFormsApp1\BallGamesWinFormsApp1.csproj", "{BDC8047D-255D-4B35-84BD-51452CEEEAB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BallGameLibrary", "BallGameLibrary\BallGameLibrary.csproj", "{E4FAE8ED-116B-4070-95A9-01C76C8F2FC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BallGamesCatch", "BallGamesCatch\BallGamesCatch.csproj", "{2091BFBE-0513-48AB-B7BC-67133EBD5A26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BilliardsBall", "BilliardsBall\BilliardsBall.csproj", "{C9F90187-0DCA-4971-ACE9-2E669DF9A71C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Diffusion", "Diffusion\Diffusion.csproj", "{F5B8ECFF-117C-4714-A7B9-8CC8CDC36C66}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Salut", "Salut\Salut.csproj", "{AA0A113B-3A10-4E45-8C87-DDF5C266D529}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FruitNinja", "FruitNinja\FruitNinja.csproj", "{9FF5685F-D619-48DB-9F87-AC2D255A94D4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BDC8047D-255D-4B35-84BD-51452CEEEAB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BDC8047D-255D-4B35-84BD-51452CEEEAB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BDC8047D-255D-4B35-84BD-51452CEEEAB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BDC8047D-255D-4B35-84BD-51452CEEEAB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E4FAE8ED-116B-4070-95A9-01C76C8F2FC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E4FAE8ED-116B-4070-95A9-01C76C8F2FC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E4FAE8ED-116B-4070-95A9-01C76C8F2FC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E4FAE8ED-116B-4070-95A9-01C76C8F2FC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2091BFBE-0513-48AB-B7BC-67133EBD5A26}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2091BFBE-0513-48AB-B7BC-67133EBD5A26}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2091BFBE-0513-48AB-B7BC-67133EBD5A26}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2091BFBE-0513-48AB-B7BC-67133EBD5A26}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9F90187-0DCA-4971-ACE9-2E669DF9A71C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9F90187-0DCA-4971-ACE9-2E669DF9A71C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9F90187-0DCA-4971-ACE9-2E669DF9A71C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9F90187-0DCA-4971-ACE9-2E669DF9A71C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F5B8ECFF-117C-4714-A7B9-8CC8CDC36C66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5B8ECFF-117C-4714-A7B9-8CC8CDC36C66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5B8ECFF-117C-4714-A7B9-8CC8CDC36C66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5B8ECFF-117C-4714-A7B9-8CC8CDC36C66}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA0A113B-3A10-4E45-8C87-DDF5C266D529}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA0A113B-3A10-4E45-8C87-DDF5C266D529}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA0A113B-3A10-4E45-8C87-DDF5C266D529}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA0A113B-3A10-4E45-8C87-DDF5C266D529}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9FF5685F-D619-48DB-9F87-AC2D255A94D4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9FF5685F-D619-48DB-9F87-AC2D255A94D4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9FF5685F-D619-48DB-9F87-AC2D255A94D4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9FF5685F-D619-48DB-9F87-AC2D255A94D4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BDADCBAE-094C-4959-B207-45729E9E5622}
+	EndGlobalSection
+EndGlobal

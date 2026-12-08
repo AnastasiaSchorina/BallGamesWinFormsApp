@@ -1,2 +1,1 @@
-# BallGamesWinFormsApp
-Сборник разнообразных решений
+# BallGamesWinForms
