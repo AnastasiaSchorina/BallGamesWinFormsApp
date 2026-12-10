@@ -20,6 +20,9 @@
 <img width="889" height="542" alt="capture_20261210215257556" src="https://github.com/user-attachments/assets/37aa3834-c6a0-493d-98af-7cea84dc8074" />
 
 #### 5. FruitNinja
+<img width="839" height="514" alt="capture_20261210221453968" src="https://github.com/user-attachments/assets/4b0ae85a-af19-499b-ab87-fe2d3a5ae526" />
+
+
 #### 6. Salut
 
 ## Техническая часть
