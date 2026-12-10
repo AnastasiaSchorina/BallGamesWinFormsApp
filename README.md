@@ -15,6 +15,7 @@
 <img width="990" height="522" alt="capture_20261210212942495" src="https://github.com/user-attachments/assets/7b0d73ce-af8f-4195-b5d7-84f14c5c6242" />
 
 #### 3. BilliardsBall
+Создаются шарики в рандомном месте с рандомными скоростями. При соударении об стенку происходит подсчет этих ударений.
 <img width="831" height="519" alt="capture_20261210214128123" src="https://github.com/user-attachments/assets/f8f4dae8-cfc6-4349-ac62-54ccd6a694ca" />
 
 #### 4. Diffusion
