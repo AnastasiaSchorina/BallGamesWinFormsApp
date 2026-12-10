@@ -8,6 +8,7 @@
 
 ## 📋 Правила игры
 #### 1. BallGamesCatch
+Создание 
 <img width="844" height="530" alt="capture_20261210211710436" src="https://github.com/user-attachments/assets/581fd4d3-83d4-4416-97fa-c37d6f4c028e" />
 
 #### 2. BallGamesWinFormsApp1
@@ -23,6 +24,7 @@
 <img width="839" height="514" alt="capture_20261210221453968" src="https://github.com/user-attachments/assets/4b0ae85a-af19-499b-ab87-fe2d3a5ae526" />
 
 #### 6. Salut
+
 <img width="864" height="534" alt="capture_20261210221819856" src="https://github.com/user-attachments/assets/b01d841a-d781-4506-913e-f961be1d9116" />
 
 ## Техническая часть
