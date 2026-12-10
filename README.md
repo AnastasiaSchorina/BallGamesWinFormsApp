@@ -8,9 +8,17 @@
 
 ## 📋 Правила игры
 #### 1. BallGamesCatch
+<img width="844" height="530" alt="capture_20261210211710436" src="https://github.com/user-attachments/assets/581fd4d3-83d4-4416-97fa-c37d6f4c028e" />
+
 #### 2. BallGamesWinFormsApp1
+<img width="990" height="522" alt="capture_20261210212942495" src="https://github.com/user-attachments/assets/7b0d73ce-af8f-4195-b5d7-84f14c5c6242" />
+
 #### 3. BilliardsBall
+<img width="831" height="519" alt="capture_20261210214128123" src="https://github.com/user-attachments/assets/f8f4dae8-cfc6-4349-ac62-54ccd6a694ca" />
+
 #### 4. Diffusion
+<img width="889" height="542" alt="capture_20261210215257556" src="https://github.com/user-attachments/assets/37aa3834-c6a0-493d-98af-7cea84dc8074" />
+
 #### 5. FruitNinja
 #### 6. Salut
 
