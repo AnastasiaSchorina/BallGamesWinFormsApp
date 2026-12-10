@@ -8,7 +8,7 @@
 
 ## 📋 Правила игры
 #### 1. BallGamesCatch
-Создание 
+Создаются шарики в рандомном месте и в произвольном направлении начинают двигаться. Поймай как можно больше шариков. 
 <img width="844" height="530" alt="capture_20261210211710436" src="https://github.com/user-attachments/assets/581fd4d3-83d4-4416-97fa-c37d6f4c028e" />
 
 #### 2. BallGamesWinFormsApp1
