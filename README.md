@@ -12,7 +12,8 @@
 
 ## Техническая часть
 ### Архитектура
-<img width="434" height="516" alt="capture_20261130222308372" src="https://github.com/user-attachments/assets/9d0452b3-814f-42e2-95b0-81d94e19c758" />
+<img width="414" height="923" alt="capture_20261210204856999" src="https://github.com/user-attachments/assets/93d97d37-9ffb-4383-ab64-c26f84bd89ad" />
+
 
 
 
